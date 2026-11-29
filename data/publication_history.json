@@ -3,7 +3,7 @@
   "channel": "pinterest_rss",
   "feed_url": "https://leobergmannauthor.github.io/feed.xml",
   "board": "Schnelle & einfache Rezepte",
-  "last_updated_at": "2026-11-29T11:57:11Z",
+  "last_updated_at": "2026-11-29T21:46:05Z",
   "items": [
     {
       "content_id": "airfryer-kochbuch",
@@ -8434,7 +8434,7 @@
         "first_repository_observed_at": "2026-11-28T21:44:37Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-11-29T14:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -8453,7 +8453,7 @@
         "first_repository_observed_at": "2026-11-28T21:44:37Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-11-29T17:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -8472,7 +8472,7 @@
         "first_repository_observed_at": "2026-11-28T21:44:37Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-11-29T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -8524,12 +8524,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/008_liver-recipe_043.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/008_liver/recipe_043.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-11-29T14:00:00Z",
+        "first_repository_observed_at": "2026-11-29T21:46:05Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-11-30T14:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -8543,12 +8543,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/009_anti_entzuendung-recipe_041.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/009_anti_entzuendung/recipe_041.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-11-29T17:00:00Z",
+        "first_repository_observed_at": "2026-11-29T21:46:05Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-11-30T17:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -8562,12 +8562,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/011_hp_basics-recipe_041.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/011_hp_basics/recipe_041.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-11-29T20:00:00Z",
+        "first_repository_observed_at": "2026-11-29T21:46:05Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-11-30T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
