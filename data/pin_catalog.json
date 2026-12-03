@@ -6,7 +6,7 @@
   "item_count": 1960,
   "ready_count": 1820,
   "blocked_count": 140,
-  "available_count": 925,
+  "available_count": 920,
   "items": [
     {
       "catalog_id": "001_protein:recipe_001",
@@ -1256,8 +1256,8 @@
       "difficulty": "Mittel",
       "image": "assets/pins/001_protein/recipe_057.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-02T11:00:00Z",
       "pin_url": null,
       "source_fingerprint": "a4309556dea0b066eeb550f39b8005ca5df54fac8529e0193c13ccae7f4ca6b8",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
@@ -3786,8 +3786,8 @@
       "difficulty": "Leicht",
       "image": "assets/pins/002_airfryer/recipe_032.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-02T14:00:00Z",
       "pin_url": null,
       "source_fingerprint": "02fd6501313c3805242160568ef0354266658778f3551e4411d90343e2210864",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
@@ -7438,8 +7438,8 @@
       "difficulty": "Leicht",
       "image": "assets/pins/003_vegetarisch/recipe_058.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-02T17:00:00Z",
       "pin_url": null,
       "source_fingerprint": "7ab81d67cbf42a3686eca8594cd1c8c3d44ecc04b591447aa5aa5d4a98c52327",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
@@ -10496,8 +10496,8 @@
       "difficulty": "Mittel",
       "image": "assets/pins/004_meal_prep/recipe_057.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-02T20:00:00Z",
       "pin_url": null,
       "source_fingerprint": "2d82d839b1dc5d408ab2e9d107573396c72321e92d06806c4cab4d8347f4cba4",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
@@ -32034,8 +32034,8 @@
       "difficulty": "Einfach",
       "image": "assets/pins/012_hp_veggie/recipe_056.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-02T08:00:00Z",
       "pin_url": null,
       "source_fingerprint": "2296561a0ebc5ec9ad1670ce5f92357764f590df9905b97f9e28fba1cbd446d0",
       "creative_version": "de-recipe-v4-food-first-1000x1500"

@@ -3,7 +3,7 @@
   "channel": "pinterest_rss",
   "feed_url": "https://leobergmannauthor.github.io/feed.xml",
   "board": "Schnelle & einfache Rezepte",
-  "last_updated_at": "2026-12-02T12:27:25Z",
+  "last_updated_at": "2026-12-03T16:34:36Z",
   "items": [
     {
       "content_id": "airfryer-kochbuch",
@@ -8719,7 +8719,7 @@
         "first_repository_observed_at": "2026-12-02T12:27:25Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-02T14:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -8738,7 +8738,7 @@
         "first_repository_observed_at": "2026-12-02T12:27:25Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-02T17:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -8757,7 +8757,7 @@
         "first_repository_observed_at": "2026-12-02T12:27:25Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-02T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -8776,7 +8776,7 @@
         "first_repository_observed_at": "2026-12-02T12:27:25Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-03T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -8795,7 +8795,7 @@
         "first_repository_observed_at": "2026-12-02T12:27:25Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-03T11:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -8809,12 +8809,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/001_protein-recipe_043.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/001_protein/recipe_043.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-02T14:00:00Z",
+        "first_repository_observed_at": "2026-12-03T16:34:36Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-03T14:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -8828,12 +8828,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/002_airfryer-recipe_014.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/002_airfryer/recipe_014.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-02T17:00:00Z",
+        "first_repository_observed_at": "2026-12-03T16:34:36Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-03T17:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -8847,12 +8847,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/003_vegetarisch-recipe_044.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/003_vegetarisch/recipe_044.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-02T20:00:00Z",
+        "first_repository_observed_at": "2026-12-03T16:34:36Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-03T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -8866,12 +8866,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/004_meal_prep-recipe_043.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/004_meal_prep/recipe_043.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-03T08:00:00Z",
+        "first_repository_observed_at": "2026-12-03T16:34:36Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-04T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -8885,12 +8885,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/005_low_carb-recipe_044.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/005_low_carb/recipe_044.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-03T11:00:00Z",
+        "first_repository_observed_at": "2026-12-03T16:34:36Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-04T11:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -8904,12 +8904,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/006_family-recipe_045.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/006_family/recipe_045.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-03T14:00:00Z",
+        "first_repository_observed_at": "2026-12-03T16:34:36Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-04T14:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11704,6 +11704,101 @@
       "pinterest": {
         "status": "not_yet_eligible",
         "expected_import_by": "2027-01-02T20:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "012_hp_veggie-recipe_056",
+      "title": "Kichererbsen-Tikka mit Joghurt",
+      "scheduled_at": "2027-01-02T08:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/012_hp_veggie-recipe_056.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/012_hp_veggie/recipe_056.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-03T08:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "001_protein-recipe_057",
+      "title": "Putenbrust mit Süßkartoffelpüree und grünen Bohnen",
+      "scheduled_at": "2027-01-02T11:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/001_protein-recipe_057.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/001_protein/recipe_057.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-03T11:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "002_airfryer-recipe_032",
+      "title": "Hackbällchen italienische Art",
+      "scheduled_at": "2027-01-02T14:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/002_airfryer-recipe_032.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/002_airfryer/recipe_032.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-03T14:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "003_vegetarisch-recipe_058",
+      "title": "Ofengemüse kunterbunt mit Quark-Dip",
+      "scheduled_at": "2027-01-02T17:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/003_vegetarisch-recipe_058.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/003_vegetarisch/recipe_058.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-03T17:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "004_meal_prep-recipe_057",
+      "title": "Puten-Gulasch mit Paprika",
+      "scheduled_at": "2027-01-02T20:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/004_meal_prep-recipe_057.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/004_meal_prep/recipe_057.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-03T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
         "last_checked_at": null
