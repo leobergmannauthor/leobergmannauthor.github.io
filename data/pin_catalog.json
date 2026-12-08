@@ -6,7 +6,7 @@
   "item_count": 1960,
   "ready_count": 1820,
   "blocked_count": 140,
-  "available_count": 900,
+  "available_count": 895,
   "items": [
     {
       "catalog_id": "001_protein:recipe_001",
@@ -7482,8 +7482,8 @@
       "difficulty": "Mittel",
       "image": "assets/pins/003_vegetarisch/recipe_060.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-07T08:00:00Z",
       "pin_url": null,
       "source_fingerprint": "6b7fb50a745e79a5159f755ad4e200d606826a4e73a97b15bcac36778e1884f6",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
@@ -10562,8 +10562,8 @@
       "difficulty": "Mittel",
       "image": "assets/pins/004_meal_prep/recipe_060.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-07T11:00:00Z",
       "pin_url": null,
       "source_fingerprint": "92b42ea8ca892b61eb187bfd03c276c317b6af54d9296250ce54aa5442ea6c0e",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
@@ -13642,8 +13642,8 @@
       "difficulty": "Leicht",
       "image": "assets/pins/005_low_carb/recipe_060.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-07T14:00:00Z",
       "pin_url": null,
       "source_fingerprint": "62f911a9e2e021c09fd004bb5055dded98f3d4ec1821378bf28843b87ce8525a",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
@@ -16744,8 +16744,8 @@
       "difficulty": "Mittel",
       "image": "assets/pins/006_family/recipe_061.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-07T17:00:00Z",
       "pin_url": null,
       "source_fingerprint": "4493f246fbd90f31482f48155a7c9e4921020801e1b1e8931db5174491a698d7",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
@@ -19780,8 +19780,8 @@
       "difficulty": "Einfach",
       "image": "assets/pins/007_men/recipe_059.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-07T20:00:00Z",
       "pin_url": null,
       "source_fingerprint": "3c574c1fff7c4786e6fe662d6871441d6b3f47be6e22ec81024ea3b9d7deffbe",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
