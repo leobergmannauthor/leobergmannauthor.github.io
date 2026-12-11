@@ -3,7 +3,7 @@
   "channel": "pinterest_rss",
   "feed_url": "https://leobergmannauthor.github.io/feed.xml",
   "board": "Schnelle & einfache Rezepte",
-  "last_updated_at": "2026-12-10T18:12:13Z",
+  "last_updated_at": "2026-12-11T19:34:56Z",
   "items": [
     {
       "content_id": "airfryer-kochbuch",
@@ -9517,7 +9517,7 @@
         "first_repository_observed_at": "2026-12-10T18:12:13Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-10T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -9536,7 +9536,7 @@
         "first_repository_observed_at": "2026-12-10T18:12:13Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-11T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -9555,7 +9555,7 @@
         "first_repository_observed_at": "2026-12-10T18:12:13Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-11T11:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -9574,7 +9574,7 @@
         "first_repository_observed_at": "2026-12-10T18:12:13Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-11T14:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -9593,7 +9593,7 @@
         "first_repository_observed_at": "2026-12-10T18:12:13Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-11T17:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -9607,12 +9607,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/011_hp_basics-recipe_047.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/011_hp_basics/recipe_047.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-10T20:00:00Z",
+        "first_repository_observed_at": "2026-12-11T19:34:56Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-11T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -9626,12 +9626,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/012_hp_veggie-recipe_046.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/012_hp_veggie/recipe_046.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-11T08:00:00Z",
+        "first_repository_observed_at": "2026-12-11T19:34:56Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-12T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -9645,12 +9645,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/001_protein-recipe_047.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/001_protein/recipe_047.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-11T11:00:00Z",
+        "first_repository_observed_at": "2026-12-11T19:34:56Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-12T11:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -9664,12 +9664,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/002_airfryer-recipe_019.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/002_airfryer/recipe_019.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-11T14:00:00Z",
+        "first_repository_observed_at": "2026-12-11T19:34:56Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-12T14:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -9683,12 +9683,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/003_vegetarisch-recipe_048.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/003_vegetarisch/recipe_048.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-11T17:00:00Z",
+        "first_repository_observed_at": "2026-12-11T19:34:56Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-12T17:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -12464,6 +12464,101 @@
       "pinterest": {
         "status": "not_yet_eligible",
         "expected_import_by": "2027-01-10T20:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "007_men-recipe_060",
+      "title": "Döner selbstgemacht",
+      "scheduled_at": "2027-01-10T08:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/007_men-recipe_060.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/007_men/recipe_060.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-11T08:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "008_liver-recipe_062",
+      "title": "Makrelen-Gemüse-Pfanne",
+      "scheduled_at": "2027-01-10T11:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/008_liver-recipe_062.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/008_liver/recipe_062.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-11T11:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "009_anti_entzuendung-recipe_062",
+      "title": "Hähnchen-Wrap mit Hummus",
+      "scheduled_at": "2027-01-10T14:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/009_anti_entzuendung-recipe_062.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/009_anti_entzuendung/recipe_062.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-11T14:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "011_hp_basics-recipe_061",
+      "title": "Thunfisch-Salat mit Ei",
+      "scheduled_at": "2027-01-10T17:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/011_hp_basics-recipe_061.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/011_hp_basics/recipe_061.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-11T17:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "012_hp_veggie-recipe_060",
+      "title": "Linsen-Salat mit Ei",
+      "scheduled_at": "2027-01-10T20:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/012_hp_veggie-recipe_060.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/012_hp_veggie/recipe_060.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-11T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
         "last_checked_at": null
