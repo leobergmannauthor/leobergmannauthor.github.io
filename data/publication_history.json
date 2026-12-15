@@ -3,7 +3,7 @@
   "channel": "pinterest_rss",
   "feed_url": "https://leobergmannauthor.github.io/feed.xml",
   "board": "Schnelle & einfache Rezepte",
-  "last_updated_at": "2026-12-14T19:16:26Z",
+  "last_updated_at": "2026-12-15T23:07:27Z",
   "items": [
     {
       "content_id": "airfryer-kochbuch",
@@ -9897,7 +9897,7 @@
         "first_repository_observed_at": "2026-12-14T19:16:26Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-14T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -9916,7 +9916,7 @@
         "first_repository_observed_at": "2026-12-14T19:16:26Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-15T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -9935,7 +9935,7 @@
         "first_repository_observed_at": "2026-12-14T19:16:26Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-15T11:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -9954,7 +9954,7 @@
         "first_repository_observed_at": "2026-12-14T19:16:26Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-15T14:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -9973,7 +9973,7 @@
         "first_repository_observed_at": "2026-12-14T19:16:26Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-15T17:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -9987,12 +9987,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/008_liver-recipe_050.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/008_liver/recipe_050.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-14T20:00:00Z",
+        "first_repository_observed_at": "2026-12-15T23:07:27Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-15T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10006,12 +10006,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/009_anti_entzuendung-recipe_048.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/009_anti_entzuendung/recipe_048.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-15T08:00:00Z",
+        "first_repository_observed_at": "2026-12-15T23:07:27Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-16T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10025,12 +10025,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/011_hp_basics-recipe_049.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/011_hp_basics/recipe_049.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-15T11:00:00Z",
+        "first_repository_observed_at": "2026-12-15T23:07:27Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-16T11:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10044,12 +10044,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/012_hp_veggie-recipe_048.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/012_hp_veggie/recipe_048.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-15T14:00:00Z",
+        "first_repository_observed_at": "2026-12-15T23:07:27Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-16T14:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10063,12 +10063,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/001_protein-recipe_049.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/001_protein/recipe_049.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-15T17:00:00Z",
+        "first_repository_observed_at": "2026-12-15T23:07:27Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-16T17:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10082,12 +10082,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/002_airfryer-recipe_022.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/002_airfryer/recipe_022.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-15T20:00:00Z",
+        "first_repository_observed_at": "2026-12-15T23:07:27Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-16T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -12844,6 +12844,196 @@
       "pinterest": {
         "status": "not_yet_eligible",
         "expected_import_by": "2027-01-14T20:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "005_low_carb-recipe_063",
+      "title": "Dorade royal gegrillt mit mediterranen Kräutern",
+      "scheduled_at": "2027-01-14T08:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/005_low_carb-recipe_063.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/005_low_carb/recipe_063.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-15T08:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "006_family-recipe_064",
+      "title": "Eier in Senfsoße",
+      "scheduled_at": "2027-01-14T11:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/006_family-recipe_064.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/006_family/recipe_064.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-15T11:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "007_men-recipe_062",
+      "title": "Aglio e Olio",
+      "scheduled_at": "2027-01-14T14:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/007_men-recipe_062.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/007_men/recipe_062.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-15T14:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "008_liver-recipe_064",
+      "title": "Heilbutt mit Tomaten und Kapern",
+      "scheduled_at": "2027-01-14T17:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/008_liver-recipe_064.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/008_liver/recipe_064.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-15T17:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "009_anti_entzuendung-recipe_064",
+      "title": "Hähnchen-Pilz-Pfanne",
+      "scheduled_at": "2027-01-14T20:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/009_anti_entzuendung-recipe_064.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/009_anti_entzuendung/recipe_064.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-15T20:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "011_hp_basics-recipe_063",
+      "title": "Lachs mit Frischkäse und Dill",
+      "scheduled_at": "2027-01-15T08:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/011_hp_basics-recipe_063.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/011_hp_basics/recipe_063.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-16T08:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "012_hp_veggie-recipe_062",
+      "title": "Kichererbsen-Reispfanne mit Ei",
+      "scheduled_at": "2027-01-15T11:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/012_hp_veggie-recipe_062.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/012_hp_veggie/recipe_062.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-16T11:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "001_protein-recipe_063",
+      "title": "Rindfleisch Linsensuppe mit Gemüse",
+      "scheduled_at": "2027-01-15T14:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/001_protein-recipe_063.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/001_protein/recipe_063.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-16T14:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "002_airfryer-recipe_038",
+      "title": "Rindergeschnetzeltes Stroganoff",
+      "scheduled_at": "2027-01-15T17:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/002_airfryer-recipe_038.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/002_airfryer/recipe_038.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-16T17:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "003_vegetarisch-recipe_065",
+      "title": "Süßkartoffel aus dem Ofen mit Kichererbsen",
+      "scheduled_at": "2027-01-15T20:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/003_vegetarisch-recipe_065.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/003_vegetarisch/recipe_065.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-16T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
         "last_checked_at": null
