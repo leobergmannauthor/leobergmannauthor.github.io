@@ -3,7 +3,7 @@
   "channel": "pinterest_rss",
   "feed_url": "https://leobergmannauthor.github.io/feed.xml",
   "board": "Schnelle & einfache Rezepte",
-  "last_updated_at": "2026-12-16T14:24:07Z",
+  "last_updated_at": "2026-12-17T09:51:34Z",
   "items": [
     {
       "content_id": "airfryer-kochbuch",
@@ -10068,7 +10068,7 @@
         "first_repository_observed_at": "2026-12-15T23:07:27Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-16T17:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10087,7 +10087,7 @@
         "first_repository_observed_at": "2026-12-15T23:07:27Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-16T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10106,7 +10106,7 @@
         "first_repository_observed_at": "2026-12-16T14:24:07Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-17T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10158,12 +10158,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/006_family-recipe_051.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/006_family/recipe_051.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-16T17:00:00Z",
+        "first_repository_observed_at": "2026-12-17T09:51:34Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-17T17:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10177,12 +10177,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/007_men-recipe_049.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/007_men/recipe_049.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-16T20:00:00Z",
+        "first_repository_observed_at": "2026-12-17T09:51:34Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-17T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10196,12 +10196,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/008_liver-recipe_051.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/008_liver/recipe_051.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-17T08:00:00Z",
+        "first_repository_observed_at": "2026-12-17T09:51:34Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-18T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -13034,6 +13034,101 @@
       "pinterest": {
         "status": "not_yet_eligible",
         "expected_import_by": "2027-01-16T20:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "004_meal_prep-recipe_064",
+      "title": "Königsberger Klopse (Meal Prep Edition)",
+      "scheduled_at": "2027-01-16T08:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/004_meal_prep-recipe_064.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/004_meal_prep/recipe_064.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-17T08:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "005_low_carb-recipe_064",
+      "title": "Lachs-Sahne-Gratin mit Brokkoli",
+      "scheduled_at": "2027-01-16T11:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/005_low_carb-recipe_064.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/005_low_carb/recipe_064.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-17T11:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "006_family-recipe_065",
+      "title": "Griechischer Nudelsalat",
+      "scheduled_at": "2027-01-16T14:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/006_family-recipe_065.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/006_family/recipe_065.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-17T14:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "007_men-recipe_063",
+      "title": "Schnelle Tacos",
+      "scheduled_at": "2027-01-16T17:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/007_men-recipe_063.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/007_men/recipe_063.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-17T17:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "008_liver-recipe_065",
+      "title": "Thunfisch-Steaks mit Sesam",
+      "scheduled_at": "2027-01-16T20:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/008_liver-recipe_065.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/008_liver/recipe_065.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-17T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
         "last_checked_at": null
