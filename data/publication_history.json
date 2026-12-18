@@ -3,7 +3,7 @@
   "channel": "pinterest_rss",
   "feed_url": "https://leobergmannauthor.github.io/feed.xml",
   "board": "Schnelle & einfache Rezepte",
-  "last_updated_at": "2026-12-18T09:37:35Z",
+  "last_updated_at": "2026-12-18T18:55:11Z",
   "items": [
     {
       "content_id": "airfryer-kochbuch",
@@ -10220,7 +10220,7 @@
         "first_repository_observed_at": "2026-12-17T19:00:46Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-18T11:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10239,7 +10239,7 @@
         "first_repository_observed_at": "2026-12-17T19:00:46Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-18T14:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10258,7 +10258,7 @@
         "first_repository_observed_at": "2026-12-17T19:00:46Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-18T17:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10310,12 +10310,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/003_vegetarisch-recipe_051.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/003_vegetarisch/recipe_051.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-18T11:00:00Z",
+        "first_repository_observed_at": "2026-12-18T18:55:11Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-19T11:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10329,12 +10329,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/004_meal_prep-recipe_050.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/004_meal_prep/recipe_050.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-18T14:00:00Z",
+        "first_repository_observed_at": "2026-12-18T18:55:11Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-19T14:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10348,12 +10348,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/005_low_carb-recipe_051.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/005_low_carb/recipe_051.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-18T17:00:00Z",
+        "first_repository_observed_at": "2026-12-18T18:55:11Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-19T17:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
