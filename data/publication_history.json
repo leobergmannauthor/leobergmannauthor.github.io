@@ -3,7 +3,7 @@
   "channel": "pinterest_rss",
   "feed_url": "https://leobergmannauthor.github.io/feed.xml",
   "board": "Schnelle & einfache Rezepte",
-  "last_updated_at": "2026-12-20T18:23:09Z",
+  "last_updated_at": "2026-12-21T10:35:40Z",
   "items": [
     {
       "content_id": "airfryer-kochbuch",
@@ -10467,7 +10467,7 @@
         "first_repository_observed_at": "2026-12-20T09:24:09Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-20T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10486,7 +10486,7 @@
         "first_repository_observed_at": "2026-12-20T09:24:09Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-21T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10557,12 +10557,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/005_low_carb-recipe_052.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/005_low_carb/recipe_052.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-20T20:00:00Z",
+        "first_repository_observed_at": "2026-12-21T10:35:40Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-21T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10576,12 +10576,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/006_family-recipe_053.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/006_family/recipe_053.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-21T08:00:00Z",
+        "first_repository_observed_at": "2026-12-21T10:35:40Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-22T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -13414,6 +13414,101 @@
       "pinterest": {
         "status": "not_yet_eligible",
         "expected_import_by": "2027-01-20T20:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "002_airfryer-recipe_041",
+      "title": "Köfte türkische Art",
+      "scheduled_at": "2027-01-20T08:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/002_airfryer-recipe_041.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/002_airfryer/recipe_041.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-21T08:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "003_vegetarisch-recipe_067",
+      "title": "Nudelauflauf mit Brokkoli und Sahne",
+      "scheduled_at": "2027-01-20T11:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/003_vegetarisch-recipe_067.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/003_vegetarisch/recipe_067.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-21T11:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "004_meal_prep-recipe_066",
+      "title": "Shepherd's Pie",
+      "scheduled_at": "2027-01-20T14:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/004_meal_prep-recipe_066.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/004_meal_prep/recipe_066.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-21T14:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "005_low_carb-recipe_066",
+      "title": "Schlemmerfilet Bordelaise (Low Carb Kruste)",
+      "scheduled_at": "2027-01-20T17:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/005_low_carb-recipe_066.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/005_low_carb/recipe_066.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-21T17:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "006_family-recipe_067",
+      "title": "Risotto mit Erbsen (Risi Bisi)",
+      "scheduled_at": "2027-01-20T20:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/006_family-recipe_067.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/006_family/recipe_067.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-21T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
         "last_checked_at": null
