@@ -6,7 +6,7 @@
   "item_count": 1960,
   "ready_count": 1820,
   "blocked_count": 140,
-  "available_count": 825,
+  "available_count": 820,
   "items": [
     {
       "catalog_id": "001_protein:recipe_001",
@@ -1454,8 +1454,8 @@
       "difficulty": "Mittel",
       "image": "assets/pins/001_protein/recipe_066.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-22T08:00:00Z",
       "pin_url": null,
       "source_fingerprint": "81a3dd0463b2d8521f18cd1c47527799c6fa7d3d2782659340f05ba27bac85ed",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
@@ -4006,8 +4006,8 @@
       "difficulty": "Leicht",
       "image": "assets/pins/002_airfryer/recipe_042.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-22T11:00:00Z",
       "pin_url": null,
       "source_fingerprint": "994335dbd310f0c67637533c43893ecbf96067ba40afe9bf77a135e309d884b5",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
@@ -7658,8 +7658,8 @@
       "difficulty": "Leicht",
       "image": "assets/pins/003_vegetarisch/recipe_068.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-22T14:00:00Z",
       "pin_url": null,
       "source_fingerprint": "25ac989c9c4611ed85a9c300210d33b5e88dc644d0a6605cb5a75016f3b30faf",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
@@ -10716,8 +10716,8 @@
       "difficulty": "Leicht",
       "image": "assets/pins/004_meal_prep/recipe_067.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-22T17:00:00Z",
       "pin_url": null,
       "source_fingerprint": "0b92f42e8074284505d1c65b35aa06ad1a4a20d8f05dfa0b8f201c64e5086fab",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
@@ -13796,8 +13796,8 @@
       "difficulty": "Mittel",
       "image": "assets/pins/005_low_carb/recipe_067.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-22T20:00:00Z",
       "pin_url": null,
       "source_fingerprint": "a56988e2aa356761ae0665ed27f7e3446a28cd765b1fdb782b0825b284ba76a2",
       "creative_version": "de-recipe-v4-food-first-1000x1500"

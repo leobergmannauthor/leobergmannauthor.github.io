@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-22T10:15:15.492476+00:00",
+  "last_run_at": "2026-12-23T10:00:24.400974+00:00",
   "scheduled_this_run": 5,
-  "scheduled_through": "2027-01-21T20:00:00Z",
-  "ready_available": 825,
+  "scheduled_through": "2027-01-22T20:00:00Z",
+  "ready_available": 820,
   "blocked_missing_asset": 140,
   "queue_status": "active",
   "cost_eur": 0
