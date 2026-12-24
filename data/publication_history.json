@@ -3,7 +3,7 @@
   "channel": "pinterest_rss",
   "feed_url": "https://leobergmannauthor.github.io/feed.xml",
   "board": "Schnelle & einfache Rezepte",
-  "last_updated_at": "2026-12-23T19:58:26Z",
+  "last_updated_at": "2026-12-24T10:24:22Z",
   "items": [
     {
       "content_id": "airfryer-kochbuch",
@@ -10752,7 +10752,7 @@
         "first_repository_observed_at": "2026-12-22T20:25:53Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-23T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10771,7 +10771,7 @@
         "first_repository_observed_at": "2026-12-23T10:00:24Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-24T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10842,12 +10842,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/009_anti_entzuendung-recipe_052.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/009_anti_entzuendung/recipe_052.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-23T20:00:00Z",
+        "first_repository_observed_at": "2026-12-24T10:24:22Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-24T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10861,12 +10861,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/011_hp_basics-recipe_053.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/011_hp_basics/recipe_053.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-24T08:00:00Z",
+        "first_repository_observed_at": "2026-12-24T10:24:22Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-25T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -13699,6 +13699,101 @@
       "pinterest": {
         "status": "not_yet_eligible",
         "expected_import_by": "2027-01-23T20:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "006_family-recipe_068",
+      "title": "Blätterteig-Taschen mit Hack",
+      "scheduled_at": "2027-01-23T08:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/006_family-recipe_068.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/006_family/recipe_068.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-24T08:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "007_men-recipe_066",
+      "title": "Schnelle Pizza-Baguettes",
+      "scheduled_at": "2027-01-23T11:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/007_men-recipe_066.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/007_men/recipe_066.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-24T11:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "008_liver-recipe_068",
+      "title": "Rotbarsch mit Fenchel",
+      "scheduled_at": "2027-01-23T14:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/008_liver-recipe_068.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/008_liver/recipe_068.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-24T14:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "009_anti_entzuendung-recipe_068",
+      "title": "Hähnchen-Süßkartoffel-Blech",
+      "scheduled_at": "2027-01-23T17:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/009_anti_entzuendung-recipe_068.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/009_anti_entzuendung/recipe_068.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-24T17:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "011_hp_basics-recipe_067",
+      "title": "Garnelen-Curry mit Kokosmilch",
+      "scheduled_at": "2027-01-23T20:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/011_hp_basics-recipe_067.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/011_hp_basics/recipe_067.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-24T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
         "last_checked_at": null
