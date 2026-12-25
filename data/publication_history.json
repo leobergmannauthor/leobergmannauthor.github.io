@@ -3,7 +3,7 @@
   "channel": "pinterest_rss",
   "feed_url": "https://leobergmannauthor.github.io/feed.xml",
   "board": "Schnelle & einfache Rezepte",
-  "last_updated_at": "2026-12-24T19:59:31Z",
+  "last_updated_at": "2026-12-25T10:34:18Z",
   "items": [
     {
       "content_id": "airfryer-kochbuch",
@@ -10847,7 +10847,7 @@
         "first_repository_observed_at": "2026-12-24T10:24:22Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-24T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10866,7 +10866,7 @@
         "first_repository_observed_at": "2026-12-24T10:24:22Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-25T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10937,12 +10937,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/003_vegetarisch-recipe_054.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/003_vegetarisch/recipe_054.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-24T20:00:00Z",
+        "first_repository_observed_at": "2026-12-25T10:34:18Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-25T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -10956,12 +10956,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/004_meal_prep-recipe_053.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/004_meal_prep/recipe_053.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-25T08:00:00Z",
+        "first_repository_observed_at": "2026-12-25T10:34:18Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-26T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -13794,6 +13794,101 @@
       "pinterest": {
         "status": "not_yet_eligible",
         "expected_import_by": "2027-01-24T20:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "012_hp_veggie-recipe_066",
+      "title": "Tempeh-Pfanne mit Brokkoli",
+      "scheduled_at": "2027-01-24T08:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/012_hp_veggie-recipe_066.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/012_hp_veggie/recipe_066.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-25T08:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "001_protein-recipe_067",
+      "title": "Rührei Burrito mit Bohnen und Avocado",
+      "scheduled_at": "2027-01-24T11:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/001_protein-recipe_067.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/001_protein/recipe_067.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-25T11:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "002_airfryer-recipe_043",
+      "title": "Schweinebauch knusprig",
+      "scheduled_at": "2027-01-24T14:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/002_airfryer-recipe_043.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/002_airfryer/recipe_043.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-25T14:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "003_vegetarisch-recipe_069",
+      "title": "Feta-Päckchen aus dem Ofen mit Tomaten",
+      "scheduled_at": "2027-01-24T17:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/003_vegetarisch-recipe_069.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/003_vegetarisch/recipe_069.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-25T17:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "004_meal_prep-recipe_068",
+      "title": "Hackfleisch-Lauch-Käse-Suppe",
+      "scheduled_at": "2027-01-24T20:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/004_meal_prep-recipe_068.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/004_meal_prep/recipe_068.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-25T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
         "last_checked_at": null
