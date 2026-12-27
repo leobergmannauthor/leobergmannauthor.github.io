@@ -3,7 +3,7 @@
   "channel": "pinterest_rss",
   "feed_url": "https://leobergmannauthor.github.io/feed.xml",
   "board": "Schnelle & einfache Rezepte",
-  "last_updated_at": "2026-12-26T18:52:26Z",
+  "last_updated_at": "2026-12-27T10:17:39Z",
   "items": [
     {
       "content_id": "airfryer-kochbuch",
@@ -11037,7 +11037,7 @@
         "first_repository_observed_at": "2026-12-26T09:59:53Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-26T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11056,7 +11056,7 @@
         "first_repository_observed_at": "2026-12-26T09:59:53Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-27T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11127,12 +11127,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/002_airfryer-recipe_029.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/002_airfryer/recipe_029.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-26T20:00:00Z",
+        "first_repository_observed_at": "2026-12-27T10:17:39Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-27T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11146,12 +11146,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/003_vegetarisch-recipe_055.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/003_vegetarisch/recipe_055.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-27T08:00:00Z",
+        "first_repository_observed_at": "2026-12-27T10:17:39Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-28T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -13984,6 +13984,101 @@
       "pinterest": {
         "status": "not_yet_eligible",
         "expected_import_by": "2027-01-26T20:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "011_hp_basics-recipe_068",
+      "title": "Forellenfilet mit Kräuterkruste",
+      "scheduled_at": "2027-01-26T08:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/011_hp_basics-recipe_068.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/011_hp_basics/recipe_068.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-27T08:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "012_hp_veggie-recipe_067",
+      "title": "Tofu-Scramble mit Kurkuma und Spinat",
+      "scheduled_at": "2027-01-26T11:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/012_hp_veggie-recipe_067.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/012_hp_veggie/recipe_067.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-27T11:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "001_protein-recipe_068",
+      "title": "Hähnchen Pilz Risotto light",
+      "scheduled_at": "2027-01-26T14:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/001_protein-recipe_068.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/001_protein/recipe_068.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-27T14:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "002_airfryer-recipe_044",
+      "title": "Rinder-Satay mit Erdnusssauce",
+      "scheduled_at": "2027-01-26T17:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/002_airfryer-recipe_044.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/002_airfryer/recipe_044.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-27T17:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "003_vegetarisch-recipe_070",
+      "title": "Rosenkohl geröstet mit Parmesan",
+      "scheduled_at": "2027-01-26T20:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/003_vegetarisch-recipe_070.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/003_vegetarisch/recipe_070.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-27T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
         "last_checked_at": null
