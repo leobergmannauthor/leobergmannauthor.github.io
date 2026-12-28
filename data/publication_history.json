@@ -3,7 +3,7 @@
   "channel": "pinterest_rss",
   "feed_url": "https://leobergmannauthor.github.io/feed.xml",
   "board": "Schnelle & einfache Rezepte",
-  "last_updated_at": "2026-12-28T11:31:12Z",
+  "last_updated_at": "2026-12-28T23:49:46Z",
   "items": [
     {
       "content_id": "airfryer-kochbuch",
@@ -11189,7 +11189,7 @@
         "first_repository_observed_at": "2026-12-27T18:53:07Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-28T14:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11208,7 +11208,7 @@
         "first_repository_observed_at": "2026-12-27T18:53:07Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-28T17:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11227,7 +11227,7 @@
         "first_repository_observed_at": "2026-12-28T11:31:12Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-28T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11279,12 +11279,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/011_hp_basics-recipe_055.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/011_hp_basics/recipe_055.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-28T14:00:00Z",
+        "first_repository_observed_at": "2026-12-28T23:49:46Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-29T14:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11298,12 +11298,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/012_hp_veggie-recipe_054.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/012_hp_veggie/recipe_054.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-28T17:00:00Z",
+        "first_repository_observed_at": "2026-12-28T23:49:46Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-29T17:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11317,12 +11317,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/001_protein-recipe_055.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/001_protein/recipe_055.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-28T20:00:00Z",
+        "first_repository_observed_at": "2026-12-28T23:49:46Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-29T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -14174,6 +14174,101 @@
       "pinterest": {
         "status": "not_yet_eligible",
         "expected_import_by": "2027-01-28T20:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "009_anti_entzuendung-recipe_070",
+      "title": "Ingwer-Zitronen-Hähnchen",
+      "scheduled_at": "2027-01-28T08:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/009_anti_entzuendung-recipe_070.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/009_anti_entzuendung/recipe_070.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-29T08:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "011_hp_basics-recipe_069",
+      "title": "Lachs-Rührei",
+      "scheduled_at": "2027-01-28T11:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/011_hp_basics-recipe_069.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/011_hp_basics/recipe_069.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-29T11:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "012_hp_veggie-recipe_068",
+      "title": "Gebackener Tofu mit Erdnusssauce",
+      "scheduled_at": "2027-01-28T14:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/012_hp_veggie-recipe_068.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/012_hp_veggie/recipe_068.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-29T14:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "001_protein-recipe_069",
+      "title": "Hähnchen Gyros Bowl mit Tzatziki und Bulgur",
+      "scheduled_at": "2027-01-28T17:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/001_protein-recipe_069.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/001_protein/recipe_069.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-29T17:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "002_airfryer-recipe_045",
+      "title": "Hähnchen-Drumsticks scharf",
+      "scheduled_at": "2027-01-28T20:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/002_airfryer-recipe_045.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/002_airfryer/recipe_045.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-29T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
         "last_checked_at": null
