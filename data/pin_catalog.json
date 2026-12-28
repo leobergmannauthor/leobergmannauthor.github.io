@@ -6,7 +6,7 @@
   "item_count": 1960,
   "ready_count": 1820,
   "blocked_count": 140,
-  "available_count": 800,
+  "available_count": 795,
   "items": [
     {
       "catalog_id": "001_protein:recipe_001",
@@ -10760,8 +10760,8 @@
       "difficulty": "Mittel",
       "image": "assets/pins/004_meal_prep/recipe_069.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-27T08:00:00Z",
       "pin_url": null,
       "source_fingerprint": "4dd6d285d4accaa0449fdd4cf4abdf31ffedaffbfe65bf85c73082ad8b1e8916",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
@@ -13840,8 +13840,8 @@
       "difficulty": "Leicht",
       "image": "assets/pins/005_low_carb/recipe_069.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-27T11:00:00Z",
       "pin_url": null,
       "source_fingerprint": "9c83e67ad776f1749b99390e23cbc89c032aa8dffc88f4754615a85ed90e24ad",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
@@ -16942,8 +16942,8 @@
       "difficulty": "Simpel",
       "image": "assets/pins/006_family/recipe_070.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-27T14:00:00Z",
       "pin_url": null,
       "source_fingerprint": "73ccd9d75251607fc0acdc5674f2bc369921db8752b82e3bb3417c4cece973aa",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
@@ -19978,8 +19978,8 @@
       "difficulty": "Einfach",
       "image": "assets/pins/007_men/recipe_068.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-27T17:00:00Z",
       "pin_url": null,
       "source_fingerprint": "5408879b04900464e83433efe674f7a41ebac4ebf69de3492f54a0946e242eda",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
@@ -23102,8 +23102,8 @@
       "difficulty": "Leicht",
       "image": "assets/pins/008_liver/recipe_070.jpg",
       "asset_status": "ready",
-      "publication_status": "available",
-      "scheduled_at": null,
+      "publication_status": "scheduled",
+      "scheduled_at": "2027-01-27T20:00:00Z",
       "pin_url": null,
       "source_fingerprint": "74b08e527ccc8ff2751f7c1504b861d7d46d9a4838d9b28792dbdc21fd31e456",
       "creative_version": "de-recipe-v4-food-first-1000x1500"
