@@ -3,7 +3,7 @@
   "channel": "pinterest_rss",
   "feed_url": "https://leobergmannauthor.github.io/feed.xml",
   "board": "Schnelle & einfache Rezepte",
-  "last_updated_at": "2026-12-29T10:59:00Z",
+  "last_updated_at": "2026-12-29T21:12:56Z",
   "items": [
     {
       "content_id": "airfryer-kochbuch",
@@ -11265,7 +11265,7 @@
         "first_repository_observed_at": "2026-12-28T11:31:12Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-29T11:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11284,7 +11284,7 @@
         "first_repository_observed_at": "2026-12-28T23:49:46Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-29T14:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11303,7 +11303,7 @@
         "first_repository_observed_at": "2026-12-28T23:49:46Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-29T17:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11322,7 +11322,7 @@
         "first_repository_observed_at": "2026-12-28T23:49:46Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-29T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11355,12 +11355,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/003_vegetarisch-recipe_056.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/003_vegetarisch/recipe_056.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-29T11:00:00Z",
+        "first_repository_observed_at": "2026-12-29T21:12:56Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-30T11:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11374,12 +11374,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/004_meal_prep-recipe_055.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/004_meal_prep/recipe_055.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-29T14:00:00Z",
+        "first_repository_observed_at": "2026-12-29T21:12:56Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-30T14:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11393,12 +11393,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/005_low_carb-recipe_056.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/005_low_carb/recipe_056.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-29T17:00:00Z",
+        "first_repository_observed_at": "2026-12-29T21:12:56Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-30T17:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11412,12 +11412,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/006_family-recipe_057.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/006_family/recipe_057.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-29T20:00:00Z",
+        "first_repository_observed_at": "2026-12-29T21:12:56Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-30T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
