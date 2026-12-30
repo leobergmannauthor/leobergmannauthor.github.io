@@ -3,7 +3,7 @@
   "channel": "pinterest_rss",
   "feed_url": "https://leobergmannauthor.github.io/feed.xml",
   "board": "Schnelle & einfache Rezepte",
-  "last_updated_at": "2026-12-29T21:12:56Z",
+  "last_updated_at": "2026-12-30T10:46:06Z",
   "items": [
     {
       "content_id": "airfryer-kochbuch",
@@ -11341,7 +11341,7 @@
         "first_repository_observed_at": "2026-12-29T10:59:00Z"
       },
       "pinterest": {
-        "status": "awaiting_import_confirmation",
+        "status": "confirmation_overdue",
         "expected_import_by": "2026-12-30T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -11431,12 +11431,12 @@
       "page_url": "https://leobergmannauthor.github.io/rezepte/007_men-recipe_055.html",
       "image_url": "https://leobergmannauthor.github.io/assets/pins/007_men/recipe_055.jpg",
       "rss": {
-        "status": "scheduled",
-        "feed_item_pub_date": null,
-        "first_repository_observed_at": null
+        "status": "published_to_feed",
+        "feed_item_pub_date": "2026-12-30T08:00:00Z",
+        "first_repository_observed_at": "2026-12-30T10:46:06Z"
       },
       "pinterest": {
-        "status": "not_yet_eligible",
+        "status": "awaiting_import_confirmation",
         "expected_import_by": "2026-12-31T08:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
@@ -14269,6 +14269,101 @@
       "pinterest": {
         "status": "not_yet_eligible",
         "expected_import_by": "2027-01-29T20:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "003_vegetarisch-recipe_064",
+      "title": "Gefüllte Champignons mit Frischkäse",
+      "scheduled_at": "2027-01-29T08:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/003_vegetarisch-recipe_064.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/003_vegetarisch/recipe_064.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-30T08:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "004_meal_prep-recipe_070",
+      "title": "Currywurst-Gulasch mit Reis",
+      "scheduled_at": "2027-01-29T11:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/004_meal_prep-recipe_070.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/004_meal_prep/recipe_070.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-30T11:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "005_low_carb-recipe_070",
+      "title": "Thunfisch-Frikadellen (aus der Dose)",
+      "scheduled_at": "2027-01-29T14:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/005_low_carb-recipe_070.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/005_low_carb/recipe_070.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-30T14:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "006_family-recipe_071",
+      "title": "Gnocchi-Spinat-Auflauf",
+      "scheduled_at": "2027-01-29T17:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/006_family-recipe_071.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/006_family/recipe_071.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-30T17:00:00Z",
+        "pin_url": null,
+        "confirmed_at": null,
+        "last_checked_at": null
+      }
+    },
+    {
+      "content_id": "007_men-recipe_069",
+      "title": "Knoblauch-Garnelen",
+      "scheduled_at": "2027-01-29T20:00:00Z",
+      "page_url": "https://leobergmannauthor.github.io/rezepte/007_men-recipe_069.html",
+      "image_url": "https://leobergmannauthor.github.io/assets/pins/007_men/recipe_069.jpg",
+      "rss": {
+        "status": "scheduled",
+        "feed_item_pub_date": null,
+        "first_repository_observed_at": null
+      },
+      "pinterest": {
+        "status": "not_yet_eligible",
+        "expected_import_by": "2027-01-30T20:00:00Z",
         "pin_url": null,
         "confirmed_at": null,
         "last_checked_at": null
